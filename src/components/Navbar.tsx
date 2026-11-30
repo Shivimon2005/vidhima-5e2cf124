@@ -1,7 +1,7 @@
 import { useState, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { getContact, waLink } from "@/lib/contact";
-import { Menu, X, Phone, ChevronDown, Landmark, Home, HardHat, Users, Heart, Briefcase, Info, MessageCircle, Sparkles } from "lucide-react";
+import { Menu, X, Phone, ChevronDown, Landmark, Home, HardHat, Users, Heart, Briefcase, Info, MessageCircle, Sparkles, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const wingItems = [
@@ -47,11 +47,19 @@ const wingItems = [
   },
 ];
 
-const companyItems = [
+interface CompanyNavItem {
+  label: string;
+  to: string;
+  Icon: LucideIcon;
+  desc: string;
+  badge?: string;
+}
+
+const companyItems: CompanyNavItem[] = [
   { label: "About Us", to: "/about", Icon: Info, desc: "Our story, mission, and values" },
   { label: "Leadership", to: "/leadership", Icon: Users, desc: "Meet the team behind your project" },
   { label: "CSR", to: "/csr", Icon: Heart, desc: "Community, safety & environment" },
-  { label: "Careers", to: "/careers", Icon: Briefcase, desc: "Open roles at Vidhima" },
+  { label: "Careers", to: "/careers", Icon: Briefcase, desc: "Now hiring: BDM (Marketing & Tendering)", badge: "Hiring" },
 ];
 
 const mainNavLinks = [
@@ -210,11 +218,16 @@ const Navbar = () => {
                       className="flex items-start gap-3 px-4 py-3 hover:bg-muted/60 transition-colors"
                     >
                       <div className="w-7 h-7 rounded-lg bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
-                        <item.Icon className="w-3.5 h-3.5 text-primary" />
+                        <item.Icon className="w-3.5 h-3.5 text-primary" aria-hidden="true" />
                       </div>
                       <div>
-                        <span className={`text-sm font-semibold block leading-tight ${active ? "text-primary" : "text-foreground"}`}>
+                        <span className={`text-sm font-semibold flex items-center gap-2 leading-tight ${active ? "text-primary" : "text-foreground"}`}>
                           {item.label}
+                          {item.badge && (
+                            <span className="text-[10px] uppercase tracking-wider font-semibold px-1.5 py-0.5 rounded bg-primary/15 text-primary">
+                              {item.badge}
+                            </span>
+                          )}
                         </span>
                         <span className="text-xs text-muted-foreground mt-0.5 block">{item.desc}</span>
                       </div>
@@ -328,8 +341,13 @@ const Navbar = () => {
                       location.pathname === item.to ? "text-primary font-semibold" : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
-                    <item.Icon className="w-4 h-4 shrink-0" />
-                    {item.label}
+                    <item.Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{item.label}</span>
+                    {item.badge && (
+                      <span className="ml-auto text-[10px] uppercase tracking-wider font-semibold px-1.5 py-0.5 rounded bg-primary/15 text-primary">
+                        {item.badge}
+                      </span>
+                    )}
                   </Link>
                 ))}
               </div>
