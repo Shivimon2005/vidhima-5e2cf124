@@ -30,6 +30,22 @@ const YouTubeIcon = () => (
     </svg>
   );
 
+interface FooterLink {
+  label: string;
+  to: string;
+  badge?: string;
+}
+
+const companyLinks: FooterLink[] = [
+  { label: "About Us", to: "/about" },
+  { label: "Leadership", to: "/leadership" },
+  { label: "CSR", to: "/csr" },
+  { label: "Careers", to: "/careers", badge: "Hiring" },
+  { label: "Blog", to: "/blog" },
+  { label: "FAQ", to: "/faq" },
+  { label: "Contact", to: "/contact" },
+];
+
 const Footer = () => (
     <footer className="pb-16 sm:pb-0 bg-forest-dark text-primary-foreground">
         <div className="container py-16">
@@ -88,24 +104,21 @@ const Footer = () => (
                       </div>
               
                 {/* Company links */}
-                      <div>
-                                <h4 className="font-serif text-base mb-4 text-primary-foreground/90">Company</h4>
-                                <div className="flex flex-col gap-2">
-                                  {[
-      { label: "About Us", to: "/about" },
-      { label: "Leadership", to: "/leadership" },
-      { label: "CSR", to: "/csr" },
-      { label: "Careers", to: "/careers" },
-      { label: "Blog", to: "/blog" },
-      { label: "FAQ", to: "/faq" },
-      { label: "Contact", to: "/contact" },
-                  ].map((l) => (
-                                  <Link key={l.label} to={l.to} className="text-sm opacity-70 hover:opacity-100 transition-opacity">
-                                    {l.label}
-                                  </Link>
-                                ))}
-                                </div>
-                      </div>
+                <div>
+                  <h4 className="font-serif text-base mb-4 text-primary-foreground/90">Company</h4>
+                  <div className="flex flex-col gap-2">
+                    {companyLinks.map((l) => (
+                      <Link key={l.label} to={l.to} className="text-sm opacity-70 hover:opacity-100 transition-opacity inline-flex items-center gap-2">
+                        <span>{l.label}</span>
+                        {l.badge && (
+                          <span className="text-[10px] uppercase tracking-wider font-semibold px-1.5 py-0.5 rounded bg-accent/25 text-accent">
+                            {l.badge}
+                          </span>
+                        )}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
               
                 {/* Government Tenders wing — deduplicated with descriptive anchors */}
                       <div>

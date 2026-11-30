@@ -141,6 +141,36 @@ function buildBreadcrumbSchema(crumbs: Crumb[]): string {
   });
 }
 
+function buildJobPostingSchema(url: string): string {
+  return JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "JobPosting",
+    "title": "Business Development Manager (Marketing & Tendering)",
+    "description": "Manage government tender pipeline (CPWD, PMGSY, NHPC, IREPS, NHAI, HP PWD) and drive digital marketing, client development, and planning for Vidhima Construction Pvt. Ltd. and Vidhima Design Studio in Palampur, Himachal Pradesh.",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "@id": ORG_ID,
+      "name": "Vidhima Construction Pvt. Ltd.",
+      "sameAs": BASE_URL,
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Palampur",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN",
+      },
+    },
+    "experienceRequirements": {
+      "@type": "OccupationalExperienceRequirements",
+      "monthsOfExperience": 24,
+    },
+    "url": url,
+  });
+}
+
 function buildExtraSchemas(pathname: string, canonicalUrl: string): string {
   const blocks: string[] = [];
 
@@ -168,6 +198,11 @@ function buildExtraSchemas(pathname: string, canonicalUrl: string): string {
   const crumbs = BREADCRUMBS[pathname];
   if (crumbs && crumbs.length > 1) {
     blocks.push(`<script type="application/ld+json">${buildBreadcrumbSchema(crumbs)}</script>`);
+  }
+
+  // JobPosting schema for /careers
+  if (pathname === "/careers") {
+    blocks.push(`<script type="application/ld+json">${buildJobPostingSchema(canonicalUrl)}</script>`);
   }
 
   return blocks.join("\n    ");
@@ -221,8 +256,8 @@ const STATIC_META: Record<string, PageMeta> = {
     description: "Meet the team behind Vidhima Construction — Class-I registered civil contractors in Palampur, Kangra, Himachal Pradesh.",
   },
   "/careers": {
-    title: "Construction Jobs in Palampur & Kangra — Vidhima Construction Careers",
-    description: "Civil engineering and construction career opportunities with Vidhima Construction in Palampur, Kangra, and Himachal Pradesh.",
+    title: "Careers at Vidhima Construction — Hiring Business Development Manager (Palampur)",
+    description: "Now hiring: Business Development Manager (Marketing & Tendering) at Vidhima Construction Pvt. Ltd., Palampur, Himachal Pradesh. 2+ years experience.",
   },
   "/csr": {
     title: "Corporate Social Responsibility — Vidhima Construction, HP",
