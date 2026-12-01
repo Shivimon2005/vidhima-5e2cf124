@@ -59,7 +59,7 @@ const companyItems: CompanyNavItem[] = [
   { label: "About Us", to: "/about", Icon: Info, desc: "Our story, mission, and values" },
   { label: "Leadership", to: "/leadership", Icon: Users, desc: "Meet the team behind your project" },
   { label: "CSR", to: "/csr", Icon: Heart, desc: "Community, safety & environment" },
-  { label: "Careers", to: "/careers", Icon: Briefcase, desc: "Now hiring: BDM (Marketing & Tendering)", badge: "Hiring" },
+  { label: "Careers", to: "/careers", Icon: Briefcase, desc: "Now hiring: Marketing & Business Dev roles", badge: "Hiring" },
 ];
 
 const mainNavLinks = [

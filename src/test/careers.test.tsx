@@ -13,7 +13,7 @@ vi.mock("sonner", () => ({
   },
 }));
 
-describe("Careers Job Opening & Navigation", () => {
+describe("Careers Job Openings & Navigation", () => {
   const fetchMock = vi.fn();
 
   beforeEach(() => {
@@ -27,43 +27,51 @@ describe("Careers Job Opening & Navigation", () => {
     vi.unstubAllGlobals();
   });
 
-  it("renders Business Development Manager (Marketing & Tendering) with all required details and accessible CTAs", () => {
+  it("renders Digital Marketing Associate and Business Development Manager openings with all details and accessible CTAs", () => {
     render(
       <MemoryRouter>
         <Careers />
       </MemoryRouter>
     );
 
-    const viewOpeningsLink = screen.getByRole("link", { name: /View Open Position \(1\)/i });
+    const viewOpeningsLink = screen.getByRole("link", { name: /View Open Positions \(2\)/i });
     expect(viewOpeningsLink).toHaveAttribute("href", "#openings");
     expect(viewOpeningsLink.querySelector("button")).toBeNull();
 
+    // Digital Marketing Associate
+    expect(screen.getByText("Digital Marketing Associate")).toBeInTheDocument();
+    expect(screen.getByText(/Now Hiring · Full-time, on-site/)).toBeInTheDocument();
+    expect(screen.getByText(/Vidhima Construction Pvt\. Ltd\. & Vidhima Design Studio \| Palampur, Himachal Pradesh/)).toBeInTheDocument();
+    expect(screen.getByText(/Experience: 1\+ year/)).toBeInTheDocument();
+    expect(screen.getByText("Key Responsibilities")).toBeInTheDocument();
+    expect(screen.getByText("Manage company websites, Google Business Profiles and social media channels.")).toBeInTheDocument();
+    expect(screen.getByText("Create ad creatives, graphics, reels and promotional content.")).toBeInTheDocument();
+    expect(screen.getByText("Set up, manage and optimise Meta Ads campaigns.")).toBeInTheDocument();
+    expect(screen.getByText("Plan and execute monthly content calendars.")).toBeInTheDocument();
+    expect(screen.getByText("Capture and edit project photographs and videos.")).toBeInTheDocument();
+    expect(screen.getByText("Implement basic SEO and generate qualified business leads.")).toBeInTheDocument();
+    expect(screen.getByText("Conduct competitor research and track marketing performance.")).toBeInTheDocument();
+    expect(screen.getByText("Utilise AI tools to improve marketing productivity.")).toBeInTheDocument();
+
+    expect(screen.getByText("Requirements")).toBeInTheDocument();
+    expect(screen.getByText("Minimum 1 year of digital marketing experience.")).toBeInTheDocument();
+    expect(screen.getByText("Proficiency in Canva or similar design tools.")).toBeInTheDocument();
+    expect(screen.getByText("Practical knowledge of Meta Ads Manager.")).toBeInTheDocument();
+    expect(screen.getByText("Photography, videography and video editing skills.")).toBeInTheDocument();
+    expect(screen.getByText("Basic knowledge of SEO and website management.")).toBeInTheDocument();
+    expect(screen.getByText("Strong creativity, communication and content creation skills.")).toBeInTheDocument();
+    expect(screen.getByText("Knowledge of Google Ads and Analytics is preferred.")).toBeInTheDocument();
+    expect(screen.getByText(/submit their updated CV and portfolio on WhatsApp/)).toBeInTheDocument();
+
+    // Business Development Manager (Marketing & Tendering)
     expect(screen.getByText("Business Development Manager (Marketing & Tendering)")).toBeInTheDocument();
-    expect(screen.getByText(/Vidhima Construction Pvt\. Ltd\. \| Palampur, Himachal Pradesh/)).toBeInTheDocument();
     expect(screen.getByText(/Experience: 2\+ years/)).toBeInTheDocument();
-
-    // Overview
     expect(screen.getByText(/Dharamshala–Bir–Palampur belt/)).toBeInTheDocument();
-    expect(screen.getByText(/manage our government tender pipeline/)).toBeInTheDocument();
-
-    // What you'll do
     expect(screen.getByText(/Government tendering\./)).toBeInTheDocument();
-    expect(screen.getByText(/CPWD, PMGSY, NHPC, IREPS, NHAI and HP PWD/)).toBeInTheDocument();
-    expect(screen.getByText(/Digital marketing\./)).toBeInTheDocument();
-    expect(screen.getByText(/Client development\./)).toBeInTheDocument();
-    expect(screen.getByText(/Planning and coordination\./)).toBeInTheDocument();
-
-    // What we're looking for
-    expect(screen.getByText(/2\+ years in business development, marketing or sales/)).toBeInTheDocument();
-    expect(screen.getByText(/Hands-on experience with Meta Ads Manager, Google Business Profile and WhatsApp Business\./)).toBeInTheDocument();
-    expect(screen.getByText(/Familiarity with government e-tendering portals/)).toBeInTheDocument();
-    expect(screen.getByText(/Strong written communication in English and Hindi\./)).toBeInTheDocument();
-    expect(screen.getByText(/Based in Palampur, able to commute, or willing to relocate\./)).toBeInTheDocument();
-    expect(screen.getByText(/Knowledge of RERA, website content management or Canva is a plus\./)).toBeInTheDocument();
 
     // WhatsApp apply links (no nested button inside <a>)
     const waLinks = screen.getAllByRole("link", { name: /WhatsApp|\+91 80913 66650/i });
-    expect(waLinks.length).toBeGreaterThanOrEqual(3);
+    expect(waLinks.length).toBeGreaterThanOrEqual(6);
     for (const link of waLinks) {
       expect(link.getAttribute("href")).toMatch(/^https:\/\/wa\.me\/918091366650\?text=/);
       expect(link).toHaveAttribute("target", "_blank");
@@ -78,13 +86,16 @@ describe("Careers Job Opening & Navigation", () => {
       </MemoryRouter>
     );
 
-    const applyViaFormBtn = screen.getByRole("button", { name: /Apply via Form/i });
-    fireEvent.click(applyViaFormBtn);
+    const applyButtons = screen.getAllByRole("button", { name: /Apply via Form/i });
+    expect(applyButtons).toHaveLength(2);
+
+    // Click first card's Apply via Form -> Digital Marketing Associate
+    fireEvent.click(applyButtons[0]);
 
     const nameInput = screen.getByLabelText(/Full Name \*/i) as HTMLInputElement;
     const phoneInput = screen.getByLabelText(/Phone Number \*/i) as HTMLInputElement;
     const roleInput = screen.getByLabelText(/Role Applying For \*/i) as HTMLInputElement;
-    expect(roleInput.value).toBe("Business Development Manager (Marketing & Tendering)");
+    expect(roleInput.value).toBe("Digital Marketing Associate");
     expect(document.activeElement).toBe(nameInput);
 
     // Submit without name/phone -> validation error, no fetch
@@ -100,10 +111,10 @@ describe("Careers Job Opening & Navigation", () => {
     expect(toast.error).toHaveBeenCalledWith("Please enter a valid 10-digit Indian mobile number.");
     expect(fetchMock).not.toHaveBeenCalled();
 
-    // Valid phone and short note -> calls CRM webhook and resets form
+    // Valid phone and portfolio note -> calls CRM webhook and resets form
     fireEvent.change(phoneInput, { target: { value: "9876543210" } });
-    fireEvent.change(screen.getByLabelText(/Short Note/i), {
-      target: { value: "Managed HP PWD tenders and Meta Ads campaigns" },
+    fireEvent.change(screen.getByLabelText(/Short Note \/ Portfolio Link/i), {
+      target: { value: "Portfolio: https://example.com/portfolio" },
     });
 
     fireEvent.click(submitBtn);
@@ -119,8 +130,8 @@ describe("Careers Job Opening & Navigation", () => {
     expect(body).toMatchObject({
       name: "Test Candidate",
       phone: "9876543210",
-      role: "Business Development Manager (Marketing & Tendering)",
-      message: "Managed HP PWD tenders and Meta Ads campaigns",
+      role: "Digital Marketing Associate",
+      message: "Portfolio: https://example.com/portfolio",
       wing: "careers",
       source: "vidhimaconstruction.com",
     });
@@ -148,7 +159,7 @@ describe("Careers Job Opening & Navigation", () => {
 
     fireEvent.change(nameInput, { target: { value: "Asha Devi" } });
     fireEvent.change(phoneInput, { target: { value: "9876543210" } });
-    fireEvent.change(roleInput, { target: { value: "Business Development Manager (Marketing & Tendering)" } });
+    fireEvent.change(roleInput, { target: { value: "Digital Marketing Associate" } });
 
     fireEvent.click(screen.getByRole("button", { name: /Submit Application/i }));
 
@@ -172,7 +183,7 @@ describe("Careers Job Opening & Navigation", () => {
     const companyBtn = screen.getByRole("button", { name: /Company/i });
     fireEvent.mouseEnter(companyBtn.parentElement!);
 
-    expect(screen.getByText("Now hiring: BDM (Marketing & Tendering)")).toBeInTheDocument();
+    expect(screen.getByText("Now hiring: Marketing & Business Dev roles")).toBeInTheDocument();
 
     // Mobile menu Company accordion
     const mobileMenuToggle = screen.getByRole("button", { name: /Open menu/i });
