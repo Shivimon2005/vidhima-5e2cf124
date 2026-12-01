@@ -141,12 +141,19 @@ function buildBreadcrumbSchema(crumbs: Crumb[]): string {
   });
 }
 
-function buildJobPostingSchema(url: string): string {
+interface JobSchemaInput {
+  title: string;
+  description: string;
+  monthsOfExperience: number;
+  url: string;
+}
+
+function buildJobPostingSchema(job: JobSchemaInput): string {
   return JSON.stringify({
     "@context": "https://schema.org",
     "@type": "JobPosting",
-    "title": "Business Development Manager (Marketing & Tendering)",
-    "description": "Manage government tender pipeline (CPWD, PMGSY, NHPC, IREPS, NHAI, HP PWD) and drive digital marketing, client development, and planning for Vidhima Construction Pvt. Ltd. and Vidhima Design Studio in Palampur, Himachal Pradesh.",
+    "title": job.title,
+    "description": job.description,
     "employmentType": "FULL_TIME",
     "hiringOrganization": {
       "@type": "Organization",
@@ -165,9 +172,9 @@ function buildJobPostingSchema(url: string): string {
     },
     "experienceRequirements": {
       "@type": "OccupationalExperienceRequirements",
-      "monthsOfExperience": 24,
+      "monthsOfExperience": job.monthsOfExperience,
     },
-    "url": url,
+    "url": job.url,
   });
 }
 
@@ -200,9 +207,25 @@ function buildExtraSchemas(pathname: string, canonicalUrl: string): string {
     blocks.push(`<script type="application/ld+json">${buildBreadcrumbSchema(crumbs)}</script>`);
   }
 
-  // JobPosting schema for /careers
+  // JobPosting schemas for /careers
   if (pathname === "/careers") {
-    blocks.push(`<script type="application/ld+json">${buildJobPostingSchema(canonicalUrl)}</script>`);
+    const jobs: JobSchemaInput[] = [
+      {
+        title: "Digital Marketing Associate",
+        description: "Manage websites, Google Business Profiles, social media, Meta Ads campaigns, monthly content calendars, project photography/videography, basic SEO, and AI marketing workflows for Vidhima Construction Pvt. Ltd. and Vidhima Design Studio in Palampur, Himachal Pradesh.",
+        monthsOfExperience: 12,
+        url: `${canonicalUrl}#digital-marketing-associate`,
+      },
+      {
+        title: "Business Development Manager (Marketing & Tendering)",
+        description: "Manage government tender pipeline (CPWD, PMGSY, NHPC, IREPS, NHAI, HP PWD) and drive digital marketing, client development, and planning for Vidhima Construction Pvt. Ltd. and Vidhima Design Studio in Palampur, Himachal Pradesh.",
+        monthsOfExperience: 24,
+        url: `${canonicalUrl}#business-development-manager`,
+      },
+    ];
+    for (const job of jobs) {
+      blocks.push(`<script type="application/ld+json">${buildJobPostingSchema(job)}</script>`);
+    }
   }
 
   return blocks.join("\n    ");
@@ -256,8 +279,8 @@ const STATIC_META: Record<string, PageMeta> = {
     description: "Meet the team behind Vidhima Construction — Class-I registered civil contractors in Palampur, Kangra, Himachal Pradesh.",
   },
   "/careers": {
-    title: "Careers at Vidhima Construction — Hiring Business Development Manager (Palampur)",
-    description: "Now hiring: Business Development Manager (Marketing & Tendering) at Vidhima Construction Pvt. Ltd., Palampur, Himachal Pradesh. 2+ years experience.",
+    title: "Careers at Vidhima Construction — Hiring in Palampur, HP",
+    description: "Now hiring: Digital Marketing Associate (1+ yr) and Business Development Manager (2+ yrs) at Vidhima Construction Pvt. Ltd. & Vidhima Design Studio, Palampur, Himachal Pradesh.",
   },
   "/csr": {
     title: "Corporate Social Responsibility — Vidhima Construction, HP",
