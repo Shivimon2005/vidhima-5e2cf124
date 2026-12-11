@@ -1,10 +1,28 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import SectionHeading from "@/components/SectionHeading";
 import LeadForm from "@/components/LeadForm";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
-const Contact = () => (
+const officeMaps = {
+  hp: {
+    label: "Palampur, HP (HQ)",
+    title: "Vidhima Construction office location — Palampur, Kangra, HP",
+    src: "https://maps.google.com/maps?q=32.1160157,76.5254&output=embed&z=17",
+  },
+  jk: {
+    label: "Chenani, Udhampur (J&K)",
+    title: "Vidhima Construction branch office — Anthal Chowk, Chenani, Udhampur, J&K",
+    src: "https://maps.google.com/maps?q=Anthal+Chowk+Chenani+Udhampur+182141&output=embed&z=15",
+  },
+} as const;
+
+const Contact = () => {
+  const [activeMap, setActiveMap] = useState<keyof typeof officeMaps>("hp");
+  const currentMap = officeMaps[activeMap];
+
+  return (
   <main className="pt-20">
     <section className="py-20 bg-forest-gradient text-primary-foreground">
       <div className="container">
@@ -59,10 +77,30 @@ const Contact = () => (
             </div>
 
             <div>
-              <h3 className="font-serif text-xl mb-4">Office Location</h3>
-              <div className="flex items-start gap-3 text-muted-foreground text-sm mb-4">
-                <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                <span>Near SSB Chowk, Palampur,<br />Kangra, Himachal Pradesh 176061</span>
+              <h3 className="font-serif text-xl mb-4">Office Locations</h3>
+              <div className="space-y-4 mb-5">
+                <div className="flex items-start gap-3 text-sm">
+                  <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                  <div>
+                    <span className="text-xs font-semibold uppercase tracking-wider text-primary block mb-0.5">
+                      Himachal Pradesh (Head Office)
+                    </span>
+                    <span className="text-muted-foreground">
+                      Near SSB Chowk, Palampur,<br />Kangra, Himachal Pradesh 176061
+                    </span>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3 text-sm">
+                  <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                  <div>
+                    <span className="text-xs font-semibold uppercase tracking-wider text-primary block mb-0.5">
+                      Jammu &amp; Kashmir (Branch Office)
+                    </span>
+                    <span className="text-muted-foreground">
+                      Anthal Chowk, Chenani, Teh. Chenani,<br />Distt. Udhampur, J&amp;K – 182141
+                    </span>
+                  </div>
+                </div>
               </div>
               <div className="flex items-start gap-3 text-muted-foreground text-sm">
                 <Clock className="w-5 h-5 text-primary shrink-0 mt-0.5" />
@@ -80,11 +118,29 @@ const Contact = () => (
             </div>
 
             <div>
-              <h3 className="font-serif text-xl mb-4">Find Us on Map</h3>
+              <div className="flex items-center justify-between gap-2 mb-3 flex-wrap">
+                <h3 className="font-serif text-xl">Find Us on Map</h3>
+                <div className="inline-flex rounded-lg border border-border p-0.5 bg-muted/50 text-xs">
+                  {(Object.keys(officeMaps) as (keyof typeof officeMaps)[]).map((key) => (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => setActiveMap(key)}
+                      className={`px-2.5 py-1 rounded-md font-medium transition-colors ${
+                        activeMap === key
+                          ? "bg-background text-foreground shadow-sm"
+                          : "text-muted-foreground hover:text-foreground"
+                      }`}
+                    >
+                      {officeMaps[key].label}
+                    </button>
+                  ))}
+                </div>
+              </div>
               <div className="rounded-xl overflow-hidden border border-border" style={{ height: "260px" }}>
                 <iframe
-                  title="Vidhima Construction office location — Palampur, Kangra"
-                  src="https://maps.google.com/maps?q=32.1160157,76.5254&output=embed&z=17"
+                  title={currentMap.title}
+                  src={currentMap.src}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -98,6 +154,7 @@ const Contact = () => (
       </div>
     </section>
   </main>
-);
+  );
+};
 
 export default Contact;

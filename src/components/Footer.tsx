@@ -75,7 +75,11 @@ const Footer = () => (
                                             </a>
                                             <div className="flex items-start gap-2 opacity-70">
                                                           <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
-                                                          <span>Near SSB Chowk, Palampur,<br />Kangra, Himachal Pradesh 176061</span>
+                                                          <span><strong className="font-medium text-primary-foreground/90">HP (HQ):</strong> Near SSB Chowk, Palampur, Kangra, HP 176061</span>
+                                            </div>
+                                            <div className="flex items-start gap-2 opacity-70">
+                                                          <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
+                                                          <span><strong className="font-medium text-primary-foreground/90">J&amp;K:</strong> Anthal Chowk, Chenani, Distt. Udhampur, J&amp;K 182141</span>
                                             </div>
                                 </div>
                       
