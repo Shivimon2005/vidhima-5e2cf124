@@ -30,7 +30,7 @@ const wings = [
     Icon: Landmark,
     label: "Government Tenders",
     to: "/government-tenders",
-    tagline: "Infrastructure for Himachal Pradesh",
+    tagline: "Infrastructure for Himachal Pradesh & Jammu",
     desc: "HPPWD-empanelled Class-I contractor executing roads, government buildings, drainage, and slope protection works for state and central departments.",
     points: [
       "Class-I registered contractor",
@@ -51,7 +51,7 @@ const wings = [
     label: "Real Estate Construction",
     to: "/services",
     tagline: "Turnkey Homes & Commercial Spaces",
-    desc: "From your empty plot to a finished building across Himachal Pradesh. Residential homes, commercial complexes, and hill-terrain construction with a 100% price-lock guarantee.",
+    desc: "From your empty plot to a finished building across Himachal Pradesh and Jammu. Residential homes, commercial complexes, and hill-terrain construction with a 100% price-lock guarantee.",
     points: [
       "1 turnkey hill project delivered",
       "100% price-lock contract guarantee",
@@ -102,14 +102,14 @@ const whoWeServe = [
   { icon: Home, label: "Local families building their first home" },
   { icon: Building2, label: "Investors building rental units" },
   { icon: Building2, label: "Commercial property owners" },
-  { icon: Users, label: "NRIs planning properties in Himachal Pradesh" },
+  { icon: Users, label: "NRIs planning properties in Himachal Pradesh & Jammu" },
 ];
 
 const features = [
   { icon: Shield, title: "Uncompromising Quality", desc: "Rigorous quality controls, soil analysis, and certified materials tailored to slope demands." },
   { icon: Eye, title: "Full Price Transparency", desc: "Itemized, fixed-price contracts. Stage-wise payment plan linked only to verified milestones." },
   { icon: Clock, title: "On-Time Completion", desc: "Committed project schedules with built-in buffers for hill weather patterns." },
-  { icon: Mountain, title: "Slope Construction Masters", desc: "Deep expertise in Himachal's complex slopes, retaining walls, and local municipal bye-laws." },
+  { icon: Mountain, title: "Slope Construction Masters", desc: "Deep expertise in Himachal & Jammu terrain, retaining walls, and local municipal bye-laws." },
   { icon: Wrench, title: "A-to-Z Turnkey Service", desc: "We manage everything: architectural layouts, NOC approvals, civil work, finishing, and key handover." },
 ];
 
@@ -149,7 +149,7 @@ const Index = () => {
         <div className="container relative z-10 py-32">
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-accent/25 text-accent font-serif text-sm mb-6 border border-accent/20 animate-fade-in">
-              <TrendingUp className="w-4 h-4" /> Leading Turnkey Builders in Himachal Pradesh
+              <TrendingUp className="w-4 h-4" /> Leading Turnkey Builders in Himachal Pradesh & Jammu
             </span>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-primary-foreground mb-6 leading-tight animate-fade-in-up">
               We Build Your Dream Space in the Hills, Handled Turnkey & Built to Last
@@ -376,7 +376,7 @@ const Index = () => {
       {/* Featured Projects */}
       <section className="py-20 bg-muted/40">
         <div className="container">
-          <SectionHeading label="Our Work" title="Featured Projects" description="See how we've helped plot owners across Himachal Pradesh turn their land into beautiful, functional buildings." />
+          <SectionHeading label="Our Work" title="Featured Projects" description="See how we've helped plot owners across Himachal Pradesh and Jammu turn their land into beautiful, functional buildings." />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {projects.slice(0, 6).map((p) => (
               <Link
@@ -420,7 +420,7 @@ const Index = () => {
       {/* Why Choose Us */}
       <section className="py-20">
         <div className="container">
-          <SectionHeading label="Why Us" title="Why Himachal Pradesh Trusts Us" description="We're not just builders — we're your neighbours, invested in doing it right." />
+          <SectionHeading label="Why Us" title="Why Himachal Pradesh & Jammu Trust Us" description="We're not just builders — we're your neighbours, invested in doing it right." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-12">
             {features.map((f, i) => (
               <div key={i} className="bg-card rounded-xl p-6 text-center border border-border/60 hover:shadow-card transition-shadow duration-300">

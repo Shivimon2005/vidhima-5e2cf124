@@ -127,7 +127,7 @@ const GovernmentTenders = () => {
               <Landmark className="w-3.5 h-3.5" /> Business Wing · Government Tenders
             </span>
             <h1 className="font-serif text-4xl md:text-5xl mb-5 leading-tight">
-              Trusted Contractor for Government Infrastructure in Himachal Pradesh
+              Trusted Contractor for Government Infrastructure in Himachal Pradesh & Jammu
             </h1>
             <p className="text-lg opacity-80 max-w-2xl mb-8">
               Class-I registered contractor executing roads, government buildings, drainage, and slope protection works across Kangra district and beyond.
@@ -167,7 +167,7 @@ const GovernmentTenders = () => {
           <SectionHeading
             label="Sectors"
             title="Government Sectors We Work In"
-            description="Across Kangra district and Himachal Pradesh, we execute civil works for multiple government departments."
+            description="Across Kangra district, Himachal Pradesh, and Jammu, we execute civil works for multiple government departments."
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-12">
             {sectors.map((s, i) => (
@@ -192,7 +192,7 @@ const GovernmentTenders = () => {
           <SectionHeading
             label="Portfolio"
             title="Government Tender Portfolio"
-            description="Completed and ongoing government contracts across Himachal Pradesh."
+            description="Completed and ongoing government contracts across Himachal Pradesh and Jammu."
           />
           {/* Filter tabs */}
           <div className="flex flex-wrap gap-2 mt-8 mb-10">
@@ -388,7 +388,7 @@ const GovernmentTenders = () => {
       {/* CTA */}
       <section className="py-16 bg-wing-gov-gradient text-white">
         <div className="container text-center max-w-2xl mx-auto">
-          <h2 className="font-serif text-3xl mb-4">Need a Reliable Government Contractor in HP?</h2>
+          <h2 className="font-serif text-3xl mb-4">Need a Reliable Government Contractor in HP or Jammu?</h2>
           <p className="opacity-80 mb-8">Class-I registered. Document-ready. Proven on-site delivery across Kangra district.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href="#inquiry">

@@ -235,40 +235,40 @@ function buildExtraSchemas(pathname: string, canonicalUrl: string): string {
 
 const STATIC_META: Record<string, PageMeta> = {
   "/": {
-    title: "Turnkey Builder in Palampur & Kangra | Vidhima Construction",
-    description: "Build your home or commercial space in Himachal Pradesh. HPPWD Class-I registered. 100% price-lock guarantee. Free site visit in 48 hours. Serving Palampur, Kangra, Dharamshala.",
+    title: "Turnkey Builder in Himachal Pradesh & Jammu | Vidhima Construction",
+    description: "Build your home or commercial space in Himachal Pradesh and Jammu. HPPWD Class-I registered. 100% price-lock guarantee. Free site visit in 48 hours. Serving Palampur, Kangra, Dharamshala & Jammu.",
   },
   "/about": {
-    title: "About Vidhima Construction — Class-I Contractor in Palampur, Kangra, HP",
-    description: "Learn about Vidhima Construction Pvt Ltd — Class-I registered civil contractor in Palampur, Kangra. Building earthquake-safe homes and commercial structures in Himachal Pradesh since 2019.",
+    title: "About Vidhima Construction — Class-I Contractor Serving HP & Jammu",
+    description: "Learn about Vidhima Construction Pvt Ltd — Class-I registered civil contractor in Palampur, Kangra. Building earthquake-safe homes and commercial structures across Himachal Pradesh and Jammu since 2019.",
   },
   "/services": {
-    title: "House Construction Cost Palampur | ₹1,400–2,500/sq ft | Vidhima",
-    description: "Turnkey residential & commercial construction in Kangra. Fixed-price contracts, ₹1,400–2,500/sq ft. HPPWD Class-I registered. Design, NOC, build — all in one place.",
+    title: "Construction Services in HP & Jammu | ₹1,400–2,500/sq ft | Vidhima",
+    description: "Turnkey residential & commercial construction across Himachal Pradesh and Jammu. Fixed-price contracts, ₹1,400–2,500/sq ft. HPPWD Class-I registered. Design, NOC, build — all in one place.",
   },
   "/contact": {
-    title: "Contact Vidhima Construction — Free Site Visit in Kangra & Palampur",
-    description: "Book a free site visit and estimate with Vidhima Construction in Palampur, Kangra, HP. Call or WhatsApp +91 80913 66650. Serving Kangra, Dharamshala, Baijnath.",
+    title: "Contact Vidhima Construction — Serving Himachal Pradesh & Jammu",
+    description: "Book a free site visit and estimate with Vidhima Construction across Himachal Pradesh and Jammu. Call or WhatsApp +91 80913 66650. Office in Palampur, Kangra.",
   },
   "/why-choose-us": {
-    title: "Why Choose Vidhima Construction — Trusted Contractor in Himachal Pradesh",
-    description: "Transparent pricing, seismic-safe RCC builds, and Class-I registration. Discover why homeowners in Palampur, Kangra, and Dharamshala trust Vidhima Construction.",
+    title: "Why Choose Vidhima Construction — Trusted Contractor in HP & Jammu",
+    description: "Transparent pricing, seismic-safe RCC builds, and Class-I registration. Discover why homeowners across Himachal Pradesh and Jammu trust Vidhima Construction.",
   },
   "/faq": {
     title: "Construction FAQs — House Building in Kangra & Palampur | Vidhima",
     description: "Answers to common questions about house construction in Kangra and Palampur. Costs per sq ft, TCP approvals, construction timeline, and hill terrain advice in HP.",
   },
   "/government-tenders": {
-    title: "Government Construction Tenders — HPPWD Contractor | Vidhima Construction",
-    description: "Vidhima Construction is HPPWD-empanelled Class-I contractor for government tenders in Himachal Pradesh — roads, buildings, drainage, and slope protection works.",
+    title: "Government Construction Tenders — HP & Jammu | Vidhima Construction",
+    description: "Vidhima Construction is an HPPWD-empanelled Class-I contractor for government tenders across Himachal Pradesh and Jammu — roads, buildings, drainage, and slope protection works.",
   },
   "/sub-contracting": {
-    title: "Civil Sub-contracting Services in Himachal Pradesh | Vidhima Construction",
-    description: "Reliable civil sub-contracting in Kangra and Himachal Pradesh. Structural RCC work, masonry, and finishing for developers and main contractors.",
+    title: "Civil Sub-contracting Services in HP & Jammu | Vidhima Construction",
+    description: "Reliable civil sub-contracting across Himachal Pradesh and Jammu. Structural RCC work, masonry, and finishing for developers and main contractors.",
   },
   "/projects": {
-    title: "Construction Projects in Kangra & Palampur | Vidhima Construction Portfolio",
-    description: "View residential and commercial construction projects completed and ongoing by Vidhima Construction in Kangra, Palampur, and Himachal Pradesh.",
+    title: "Construction Projects in HP & Jammu | Vidhima Construction Portfolio",
+    description: "View residential and commercial construction projects completed and ongoing by Vidhima Construction across Himachal Pradesh and Jammu.",
   },
   "/projects/neelam-residence-yol": {
     title: "Neelam Residence, Tang Narwana — G+2 House Construction | Vidhima",
@@ -283,8 +283,8 @@ const STATIC_META: Record<string, PageMeta> = {
     description: "Now hiring: Digital Marketing Associate (1+ yr) and Business Development Manager (2+ yrs) at Vidhima Construction Pvt. Ltd. & Vidhima Design Studio, Palampur, Himachal Pradesh.",
   },
   "/csr": {
-    title: "Corporate Social Responsibility — Vidhima Construction, HP",
-    description: "Vidhima Construction's commitment to community development, local employment, and sustainable construction practices in Himachal Pradesh.",
+    title: "Corporate Social Responsibility — Vidhima Construction, HP & Jammu",
+    description: "Vidhima Construction's commitment to community development, local employment, and sustainable construction practices across Himachal Pradesh and Jammu.",
   },
   "/blog": {
     title: "Hill Construction Guides — Palampur, Kangra, Dharamshala | Vidhima",
@@ -303,8 +303,8 @@ const STATIC_META: Record<string, PageMeta> = {
     description: "Looking for a home builder in Kangra? Vidhima Construction delivers turnkey residential & commercial construction across Kangra district. HPPWD Class-I registered.",
   },
   "/nri-construction-himachal-pradesh": {
-    title: "NRI Home Construction Himachal Pradesh | Vidhima Construction",
-    description: "Build your dream home in Himachal Pradesh from abroad. NRI-friendly turnkey construction in Palampur, Kangra & Dharamshala. Remote management, transparent pricing, legal support.",
+    title: "NRI Home Construction Himachal Pradesh & Jammu | Vidhima Construction",
+    description: "Build your dream home in Himachal Pradesh or Jammu from abroad. NRI-friendly turnkey construction in Palampur, Kangra, Dharamshala & Jammu. Remote management, transparent pricing, legal support.",
   },
 };
 

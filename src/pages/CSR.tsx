@@ -67,7 +67,7 @@ const CSR = () => (
         <div className="max-w-2xl">
           <span className="text-xs uppercase tracking-widest text-accent mb-3 block">CSR</span>
           <h1 className="font-serif text-4xl md:text-5xl mb-4">Our Responsibility Beyond the Build</h1>
-          <p className="opacity-80 text-lg">We operate in Himachal Pradesh's communities. What we build here shapes people's lives — that comes with an obligation to do it responsibly.</p>
+          <p className="opacity-80 text-lg">We operate across communities in Himachal Pradesh and Jammu. What we build here shapes people's lives — that comes with an obligation to do it responsibly.</p>
         </div>
       </div>
     </section>

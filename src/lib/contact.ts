@@ -9,7 +9,7 @@ const construction: SiteContact = {
   displayPhone: "+91 80913 66650",
   telHref: "tel:+918091366650",
   waNumber: "918091366650",
-  waText: "Hi, I'm interested in construction services in Himachal Pradesh.",
+  waText: "Hi, I'm interested in construction services in Himachal Pradesh / Jammu.",
 };
 
 const designStudio: SiteContact = {
@@ -17,7 +17,7 @@ const designStudio: SiteContact = {
   telHref: "tel:+918580504989",
   waNumber: "918580504989",
   waText:
-    "Hi Vidhima Design Studio, I would like to consult with an architect regarding design services for my project in Himachal Pradesh.",
+    "Hi Vidhima Design Studio, I would like to consult with an architect regarding design services for my project in Himachal Pradesh / Jammu.",
 };
 
 /** Studio pages use the studio number everywhere; the rest of the site keeps the construction number. */

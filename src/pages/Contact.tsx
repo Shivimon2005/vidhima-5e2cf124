@@ -76,7 +76,7 @@ const Contact = () => (
 
             <div className="bg-muted rounded-xl p-6">
               <h4 className="font-serif text-lg mb-2">Service Area</h4>
-              <p className="text-sm text-muted-foreground">We serve Palampur, Kangra district, and clients across Himachal Pradesh. Site visits are arranged throughout the state, and are free within 20 km of our office.</p>
+              <p className="text-sm text-muted-foreground">We serve Palampur, Kangra district, clients across Himachal Pradesh, and Jammu. Site visits are arranged throughout both regions, and are free within 20 km of our Palampur office.</p>
             </div>
 
             <div>

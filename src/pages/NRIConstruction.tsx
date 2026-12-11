@@ -7,7 +7,7 @@ import { useState } from "react";
 
 const faqs = [
   {
-    q: "How do I start a construction project in Himachal Pradesh from abroad?",
+    q: "How do I start a construction project in Himachal Pradesh or Jammu from abroad?",
     a: "The first step is a video consultation with our team to discuss your plot, budget, and timeline. We'll arrange a physical site visit with one of our engineers and send you a detailed preliminary assessment. From there, we prepare architectural drawings, handle all approvals, and manage construction end-to-end. You don't need to travel to India until handover — though you are always welcome to visit at any stage.",
   },
   {
@@ -45,7 +45,7 @@ const NRIConstruction = () => {
             "@type": ["LocalBusiness", "GeneralContractor"],
             "@id": "https://vidhimaconstruction.com/#organization",
             name: "Vidhima Construction Private Limited",
-            description: "NRI-friendly construction company in Himachal Pradesh. Turnkey home and villa construction for NRI clients in Palampur, Kangra, and Dharamshala with full remote management.",
+            description: "NRI-friendly construction company in Himachal Pradesh and Jammu. Turnkey home and villa construction for NRI clients in Palampur, Kangra, Dharamshala, and Jammu with full remote management.",
             telephone: "+918091366650",
             url: "https://vidhimaconstruction.com",
             address: {
@@ -56,7 +56,10 @@ const NRIConstruction = () => {
               postalCode: "176061",
               addressCountry: "IN",
             },
-            areaServed: { "@type": "State", name: "Himachal Pradesh" },
+            areaServed: [
+              { "@type": "State", name: "Himachal Pradesh" },
+              { "@type": "City", name: "Jammu" },
+            ],
           }),
         }}
       />
@@ -66,13 +69,13 @@ const NRIConstruction = () => {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(255,255,255,0.07),transparent_60%)] pointer-events-none" />
         <div className="container relative z-10">
           <div className="max-w-3xl">
-            <Breadcrumb items={[{ label: "NRI Construction — Himachal Pradesh" }]} className="mb-4" />
+            <Breadcrumb items={[{ label: "NRI Construction — HP & Jammu" }]} className="mb-4" />
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-widest mb-4">
               <Globe className="w-3.5 h-3.5" />
               <span>NRI & International Clients</span>
             </div>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl mb-5 leading-tight">
-              NRI Home Construction in Himachal Pradesh
+              NRI Home Construction in Himachal Pradesh & Jammu
             </h1>
             <p className="opacity-90 text-base md:text-lg leading-relaxed max-w-2xl font-light mb-8">
               Build your dream home in Palampur, Kangra, or Dharamshala from abroad. Vidhima Construction offers full remote management, transparent milestone payments, and regular visual progress reports — so you're in control from anywhere in the world.
@@ -153,7 +156,7 @@ const NRIConstruction = () => {
         <div className="container">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-serif text-2xl md:text-3xl text-foreground mb-8">
-              Popular NRI Project Types in Himachal Pradesh
+              Popular NRI Project Types in Himachal Pradesh & Jammu
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {[
@@ -178,7 +181,7 @@ const NRIConstruction = () => {
         <div className="container">
           <div className="max-w-3xl mx-auto">
             <h2 className="font-serif text-2xl md:text-3xl text-foreground mb-8">
-              Frequently Asked Questions — NRI Construction in HP
+              Frequently Asked Questions — NRI Construction in HP & Jammu
             </h2>
             <div className="space-y-3">
               {faqs.map((faq, i) => (
@@ -201,7 +204,7 @@ const NRIConstruction = () => {
           <div className="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div>
               <span className="text-xs font-semibold uppercase tracking-widest text-accent mb-2 block">NRI Free Consultation</span>
-              <h2 className="font-serif text-3xl md:text-4xl mb-4">Start Your Himachal Pradesh Project from Abroad</h2>
+              <h2 className="font-serif text-3xl md:text-4xl mb-4">Start Your HP or Jammu Project from Abroad</h2>
               <p className="opacity-90 text-sm md:text-base leading-relaxed mb-6 font-light">
                 Fill in your details and we'll schedule a free video consultation within 48 hours to discuss your project, plot, and budget.
               </p>

@@ -262,7 +262,7 @@ const Blog = () => {
                   Free Site Evaluation
                 </span>
                 <h3 className="font-serif text-2xl md:text-3xl mb-3">
-                  Have a Plot in Himachal Pradesh? Get Expert Advice
+                  Have a Plot in Himachal Pradesh or Jammu? Get Expert Advice
                 </h3>
                 <p className="text-sm md:text-base opacity-90 mb-6 leading-relaxed max-w-xl font-light">
                   Book a free 20-minute consultation with our senior civil engineers. We will analyze your plot slope, TCP zoning rules, and estimate construction costs.

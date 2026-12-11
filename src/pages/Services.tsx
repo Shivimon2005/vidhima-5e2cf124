@@ -44,7 +44,7 @@ const Services = () => (
                                                     "name": "Vidhima Construction Private Limited",
                                                     "url": "https://vidhimaconstruction.com"
                                       },
-                                      "areaServed": ["Palampur", "Kangra", "Dharamshala", "Himachal Pradesh"],
+                                      "areaServed": ["Palampur", "Kangra", "Dharamshala", "Himachal Pradesh", "Jammu"],
                                       "hasOfferCatalog": {
                                                     "@type": "OfferCatalog",
                                                     "name": "Residential Construction Packages",
@@ -94,7 +94,7 @@ const Services = () => (
                       <div className="max-w-2xl">
                                               <Breadcrumb items={[{ label: "Services" }]} className="mb-4" />
                         <span className="text-xs uppercase tracking-widest text-accent mb-3 block">Our Services</span>
-                                <h1 className="font-serif text-4xl md:text-5xl mb-4">Construction Services in Himachal Pradesh</h1>
+                                <h1 className="font-serif text-4xl md:text-5xl mb-4">Construction Services in Himachal Pradesh & Jammu</h1>
                                 <p className="opacity-80 text-lg">From your empty plot to a finished building — we handle design, approvals, and construction. Residential homes and commercial spaces, built for Himachal's unique terrain.</p>
                       </div>
               </div>
@@ -113,7 +113,7 @@ const Services = () => (
                                 </div>
                       </div>
                       <p className="text-muted-foreground max-w-3xl mb-12">
-                                We build turnkey homes on your plot across Himachal Pradesh. "Turnkey" means you hand us your land and we handle everything — architectural drawings, structural design, government approvals, and the complete construction — until we hand you the keys. Choose from our packages below or go fully custom.
+                                We build turnkey homes on your plot across Himachal Pradesh and Jammu. "Turnkey" means you hand us your land and we handle everything — architectural drawings, structural design, government approvals, and the complete construction — until we hand you the keys. Choose from our packages below or go fully custom.
                       </p>
               
                       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -164,7 +164,7 @@ const Services = () => (
                                 </div>
                       </div>
                       <p className="text-muted-foreground max-w-3xl mb-8">
-                                Building shops, offices, small commercial complexes, or mixed-use buildings on your land? We handle the structural engineering, regulatory approvals, and construction for commercial projects of all sizes across Himachal Pradesh.
+                                Building shops, offices, small commercial complexes, or mixed-use buildings on your land? We handle the structural engineering, regulatory approvals, and construction for commercial projects of all sizes across Himachal Pradesh and Jammu.
                       </p>
                       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
                         {[

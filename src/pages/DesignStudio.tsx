@@ -257,7 +257,7 @@ const DesignStudio = () => {
   const estimatedCost = (area || 0) * totalRatePerSqFt;
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Vidhima Design Studio! I am interested in your design services for a ${area} sq.ft project in Himachal Pradesh.\n\nEstimated Scope:\n${
+    `Hello Vidhima Design Studio! I am interested in your design services for a ${area} sq.ft project in Himachal Pradesh / Jammu.\n\nEstimated Scope:\n${
       includeArchitecture ? "• Complete Architecture Design (₹35/sq.ft)\n" : ""
     }${includeInterior ? "• Complete Interior Design (₹60/sq.ft)\n" : ""}${
       selectedAddons.length > 0
@@ -351,7 +351,7 @@ const DesignStudio = () => {
                   className="w-full sm:w-auto bg-[hsl(142,72%,29%)] hover:bg-[hsl(142,72%,24%)] text-white shadow-lg text-base font-semibold px-8"
                  asChild><a
                 href={`https://wa.me/918580504989?text=${encodeURIComponent(
-                  "Hi Vidhima Design Studio, I would like to consult with an architect regarding design services for my project in Himachal Pradesh."
+                  "Hi Vidhima Design Studio, I would like to consult with an architect regarding design services for my project in Himachal Pradesh / Jammu."
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -653,7 +653,7 @@ const DesignStudio = () => {
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button size="lg" className="bg-[hsl(142,72%,29%)] hover:bg-[hsl(142,72%,24%)] text-white shadow-md font-semibold" asChild><a
               href={`https://wa.me/918580504989?text=${encodeURIComponent(
-                "Hi Vidhima Design Studio, I would like to discuss a design project for my property in Himachal Pradesh."
+                "Hi Vidhima Design Studio, I would like to discuss a design project for my property in Himachal Pradesh / Jammu."
               )}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -1140,7 +1140,7 @@ const DesignStudio = () => {
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button size="lg" className="bg-[hsl(142,72%,29%)] hover:bg-[hsl(142,72%,24%)] text-white shadow-md font-semibold" asChild><a
               href={`https://wa.me/918580504989?text=${encodeURIComponent(
-                "Hi Vidhima Design Studio, I would like to discuss a design project for my property in Himachal Pradesh."
+                "Hi Vidhima Design Studio, I would like to discuss a design project for my property in Himachal Pradesh / Jammu."
               )}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -1219,7 +1219,7 @@ const DesignStudio = () => {
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button size="lg" className="bg-[hsl(142,72%,29%)] hover:bg-[hsl(142,72%,24%)] text-white shadow-md font-semibold" asChild><a
               href={`https://wa.me/918580504989?text=${encodeURIComponent(
-                "Hi Vidhima Design Studio, I would like to discuss a design project for my property in Himachal Pradesh."
+                "Hi Vidhima Design Studio, I would like to discuss a design project for my property in Himachal Pradesh / Jammu."
               )}`}
               target="_blank"
               rel="noopener noreferrer"

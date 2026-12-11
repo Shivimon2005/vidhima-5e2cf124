@@ -88,7 +88,7 @@ const SubContracting = () => {
               <HardHat className="w-3.5 h-3.5" /> Business Wing · Sub-Contracting
             </span>
             <h1 className="font-serif text-4xl md:text-5xl mb-5 leading-tight">
-              Dependable Civil Sub-Contractor for Contractors & Developers in Himachal Pradesh
+              Dependable Civil Sub-Contractor for Contractors & Developers in Himachal Pradesh & Jammu
             </h1>
             <p className="text-lg opacity-80 max-w-2xl mb-8">
               Own equipment. Experienced crew. EPF/ESI compliant. We take civil trade packages off your plate — RCC, masonry, excavation, slope works — and deliver on time to your spec.
@@ -360,7 +360,7 @@ const SubContracting = () => {
       {/* CTA */}
       <section className="py-16 bg-wing-sub-gradient text-white">
         <div className="container text-center max-w-2xl mx-auto">
-          <h2 className="font-serif text-3xl mb-4">Need a Civil Sub-Contractor in Himachal Pradesh?</h2>
+          <h2 className="font-serif text-3xl mb-4">Need a Civil Sub-Contractor in Himachal Pradesh or Jammu?</h2>
           <p className="opacity-80 mb-8">Own equipment. Experienced crew. Trade packages executed on time to your specification.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href="#sub-inquiry">

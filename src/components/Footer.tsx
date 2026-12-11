@@ -62,7 +62,7 @@ const Footer = () => (
                                             </div>
                                 </div>
                                 <p className="text-sm opacity-70 leading-relaxed mb-4">
-                                            Class-I registered construction company operating across three business verticals — Government Tenders, Real Estate Construction, and Sub-Contracting — serving Kangra district and Himachal Pradesh.
+                                            Class-I registered construction company operating across three business verticals — Government Tenders, Real Estate Construction, and Sub-Contracting — serving Himachal Pradesh and Jammu.
                                 </p>
                                 <div className="flex flex-col gap-2 text-sm">
                                             <a href="tel:+918091366650" className="flex items-center gap-2 opacity-70 hover:opacity-100 transition-opacity">

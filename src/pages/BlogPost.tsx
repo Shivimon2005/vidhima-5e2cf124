@@ -399,7 +399,7 @@ const BlogPost = () => {
 
               <div className="mt-8 p-8 rounded-2xl border border-primary/20 bg-primary/5 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
                 <div>
-                  <h3 className="font-serif text-xl text-foreground mb-2">Planning a construction project in Himachal Pradesh?</h3>
+                  <h3 className="font-serif text-xl text-foreground mb-2">Planning a construction project in Himachal Pradesh or Jammu?</h3>
                   <p className="text-xs md:text-sm text-muted-foreground max-w-md">Our local civil engineers can help you estimate costs, check TCP regulations, and assess soil stability for your plot.</p>
                 </div>
                 <div className="flex gap-3 shrink-0 flex-wrap justify-center">

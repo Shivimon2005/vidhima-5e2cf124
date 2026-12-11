@@ -175,7 +175,7 @@ const Careers = () => {
           <div className="max-w-2xl">
             <span className="text-xs uppercase tracking-widest text-accent mb-3 block">Careers — We're Hiring</span>
             <h1 className="font-serif text-4xl md:text-5xl mb-4">Build Your Career in the Hills</h1>
-            <p className="opacity-80 text-lg">We're a growing construction company in Himachal Pradesh. We hire people who take pride in their craft and hold themselves accountable.</p>
+            <p className="opacity-80 text-lg">We're a growing construction company operating across Himachal Pradesh and Jammu. We hire people who take pride in their craft and hold themselves accountable.</p>
             <div className="mt-6">
               <Button asChild variant="hero" size="lg">
                 <a href="#openings">

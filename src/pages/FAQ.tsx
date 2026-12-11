@@ -23,8 +23,8 @@ const faqs: FaqCategory[] = [
                     a: <>Yes. We offer a free rough estimate and site visit within 48 hours — no obligation. <Link to="/contact" className="text-primary underline">Contact us</Link> via phone, WhatsApp, or the form on our website and our team will arrange a visit at your convenience.</>,
           },
           {
-                    q: "What areas do you serve in Himachal Pradesh?",
-                    a: "We serve Palampur, Kangra, Dharamshala, Baijnath, Nurpur, Hamirpur, and clients across Himachal Pradesh. Free site visits within 20 km of our Palampur office; outstation visits available by appointment.",
+                    q: "What areas do you serve in Himachal Pradesh & Jammu?",
+                    a: "We serve Palampur, Kangra, Dharamshala, Baijnath, Nurpur, Hamirpur, clients across Himachal Pradesh, and Jammu. Free site visits within 20 km of our Palampur office; outstation visits available by appointment.",
           },
           {
                     q: "Are you a registered contractor?",
@@ -125,7 +125,7 @@ const FAQ = () => {
                                   <div className="max-w-2xl">
                                               <span className="text-xs uppercase tracking-widest text-accent mb-3 block">FAQ</span>
                                               <h1 className="font-serif text-4xl md:text-5xl mb-4">Frequently Asked Questions</h1>
-                                              <p className="opacity-80 text-lg">Everything you need to know about building with Vidhima Construction in Palampur, Kangra, and across Himachal Pradesh.</p>
+                                              <p className="opacity-80 text-lg">Everything you need to know about building with Vidhima Construction across Himachal Pradesh and Jammu.</p>
                                   </div>
                         </div>
                 </section>
