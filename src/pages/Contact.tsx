@@ -9,12 +9,14 @@ const officeMaps = {
   hp: {
     label: "Palampur, HP (HQ)",
     title: "Vidhima Construction office location — Palampur, Kangra, HP",
-    src: "https://maps.google.com/maps?q=32.1160157,76.5254&output=embed&z=17",
+    src: "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s32.1160157,76.5254!6i17",
+    externalUrl: "https://www.google.com/maps/search/?api=1&query=32.1160157,76.5254",
   },
   jk: {
     label: "Chenani, Udhampur (J&K)",
     title: "Vidhima Construction branch office — Anthal Chowk, Chenani, Udhampur, J&K",
-    src: "https://maps.google.com/maps?q=Anthal+Chowk+Chenani+Udhampur+182141&output=embed&z=15",
+    src: "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sAnthal+Chowk+Chenani+Udhampur+182141!6i15",
+    externalUrl: "https://www.google.com/maps/search/?api=1&query=Anthal+Chowk+Chenani+Udhampur+182141",
   },
 } as const;
 
@@ -148,6 +150,14 @@ const Contact = () => {
                   referrerPolicy="no-referrer-when-downgrade"
                 />
               </div>
+              <a
+                href={currentMap.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-2 text-xs text-primary hover:underline font-medium"
+              >
+                Open {currentMap.label} in Google Maps ↗
+              </a>
             </div>
           </div>
         </div>
